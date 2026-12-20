@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 133,
-    "timeDay": 76,
-    "timeWeek": 86,
-    "timeMonth": 190,
+    "timeDay": 62,
+    "timeWeek": 82,
+    "timeMonth": 188,
     "timeYear": 131,
     "dailyMinutesDown": {
       "2026-04-12": 19,
@@ -26,7 +26,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/minecraft.sorrowblue.com.ico",
     "slug": "minecraft-server",
     "status": "down",
-    "uptime": "4.37%",
+    "uptime": "4.36%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -37,7 +37,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-19": 13,
+      "2026-12-20": 14,
+      "2026-12-19": 1440,
       "2026-12-18": 1440,
       "2026-12-17": 1440,
       "2026-12-16": 1440,
@@ -400,8 +401,7 @@
       "2025-12-24": 1440,
       "2025-12-23": 1440,
       "2025-12-22": 1440,
-      "2025-12-21": 1440,
-      "2025-12-20": 1440
+      "2025-12-21": 1440
     }
   },
   {
@@ -416,9 +416,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 200,
-    "timeDay": 208,
-    "timeWeek": 203,
-    "timeMonth": 196,
+    "timeDay": 69,
+    "timeWeek": 180,
+    "timeMonth": 191,
     "timeYear": 194,
     "dailyMinutesDown": {}
   },
@@ -433,11 +433,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 296,
-    "timeDay": 327,
-    "timeWeek": 211,
-    "timeMonth": 218,
-    "timeYear": 278,
+    "time": 295,
+    "timeDay": 103,
+    "timeWeek": 189,
+    "timeMonth": 215,
+    "timeYear": 277,
     "dailyMinutesDown": {}
   }
 ]
