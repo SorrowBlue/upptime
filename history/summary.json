@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 133,
-    "timeDay": 62,
-    "timeWeek": 82,
-    "timeMonth": 188,
+    "timeDay": 83,
+    "timeWeek": 78,
+    "timeMonth": 178,
     "timeYear": 131,
     "dailyMinutesDown": {
       "2026-04-12": 19,
@@ -37,7 +37,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-20": 14,
+      "2026-12-21": 15,
+      "2026-12-20": 1440,
       "2026-12-19": 1440,
       "2026-12-18": 1440,
       "2026-12-17": 1440,
@@ -400,8 +401,7 @@
       "2025-12-25": 1440,
       "2025-12-24": 1440,
       "2025-12-23": 1440,
-      "2025-12-22": 1440,
-      "2025-12-21": 1440
+      "2025-12-22": 1440
     }
   },
   {
@@ -415,10 +415,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 200,
-    "timeDay": 69,
-    "timeWeek": 180,
-    "timeMonth": 191,
+    "time": 199,
+    "timeDay": 51,
+    "timeWeek": 156,
+    "timeMonth": 185,
     "timeYear": 194,
     "dailyMinutesDown": {}
   },
@@ -428,15 +428,15 @@
     "icon": "https://i0.wp.com/en.nature.global/wp-content/uploads/2020/02/cropped-Nature-Logos-13.png",
     "slug": "nature-remo-api",
     "status": "up",
-    "uptime": "95.68%",
+    "uptime": "95.69%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 295,
-    "timeDay": 103,
-    "timeWeek": 189,
-    "timeMonth": 215,
+    "time": 296,
+    "timeDay": 220,
+    "timeWeek": 195,
+    "timeMonth": 214,
     "timeYear": 277,
     "dailyMinutesDown": {}
   }
